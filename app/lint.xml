@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- libadb (módulo adb) acepta el certificado de cualquier servidor TLS. Aquí el único servidor es
+         la depuración inalámbrica del propio teléfono: AdbMdns solo acepta la dirección del teléfono,
+         el emparejamiento exige el código (SPAKE2) y Zorro comprueba con Android lo que se ha quitado.
+         Lint lo ve en el jar ya compilado del módulo; el código propio de Zorro se sigue revisando. -->
+    <issue id="TrustAllX509TrustManager">
+        <ignore path="**/classes.jar" />
+    </issue>
+</lint>

@@ -1,0 +1,43 @@
+Zorro Analyzer incluye o usa los siguientes componentes de terceros.
+Zorro Analyzer includes or uses the following third party components.
+
+
+Indicadores de stalkerware / Stalkerware indicators
+  AssoEchap/stalkerware-indicators
+  https://github.com/AssoEchap/stalkerware-indicators
+  Licencia / License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Ficheros / Files: firmas/ioc.yaml, firmas/watchware.yaml, firmas/samples.csv,
+  firmas/rules.yar, sin cambios / unmodified. La app los vuelve a bajar del
+  mismo repositorio / The app downloads them again from the same repository.
+
+Indicadores de programas espía de control remoto / Remote access spy program indicators
+  Maltrail Trails, de / by Mikhail Kasimov y / and Miroslav Stampar
+  https://github.com/stamparm/trails
+  Licencia / License: Maltrail Trails Community Data License 1.0, ver / see
+  datos-trails/trails/LICENSE.md. No es GPL / It is not GPL.
+  Se usan con permiso escrito de sus autores del 7-12-2026, solo para este
+  proyecto gratuito y no comercial / Used with written permission from their
+  authors of 7-12-2026, only for this free and non commercial project.
+  Ficheros / Files: datos-trails/trails/android_*.txt, sin cambios / unmodified.
+  La app los vuelve a bajar del mismo repositorio / The app downloads them again
+  from the same repository.
+
+YARA 4.6.0
+  https://github.com/VirusTotal/yara
+  Licencia / License: BSD-3-Clause, ver / see app/src/main/cpp/yara/COPYING
+  Cambio / Change: libyara/modules/module_list, ver / see app/src/main/cpp/yara/ORIGEN.txt
+
+Inconsolata
+  https://github.com/googlefonts/Inconsolata
+  Licencia / License: SIL Open Font License 1.1, ver / see graficos/OFL-Inconsolata.txt
+
+AndroidX, Jetpack Compose
+  https://developer.android.com/jetpack/androidx
+  Licencia / License: Apache License 2.0
+
+Kotlin, kotlinx.coroutines, kotlinx.serialization
+  https://github.com/JetBrains/kotlin
+  Licencia / License: Apache License 2.0
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

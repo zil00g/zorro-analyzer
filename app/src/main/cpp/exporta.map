@@ -1,0 +1,7 @@
+/* Lo único que sale de la librería: las funciones que llama Kotlin. libyara queda dentro. */
+{
+    global:
+        Java_com_zorroanalyzer_*;
+    local:
+        *;
+};

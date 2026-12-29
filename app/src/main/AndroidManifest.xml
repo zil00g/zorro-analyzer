@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Ver todas las apps instaladas: sin esto no hay análisis -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+    <!-- Abrir la confirmación de Android para desinstalar lo que se marque -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <!-- Saber si hay una VPN o un proxy puestos: es uno de los avisos del informe -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Solo para bajar las firmas nuevas -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Opcional: lo concede la persona a mano en Ajustes, para buscar carpetas ocultas e
+         instaladores olvidados en el almacenamiento -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" />
+    <!-- Opcional: lo concede la persona a mano en Ajustes, para ver la actividad de cada app -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" />
+    <!-- Solo para la eliminación automática, que es opcional: la notificación donde se escribe el
+         código de emparejamiento y la wifi, que es por donde va la depuración inalámbrica -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/extraccion"
+        android:fullBackupContent="@xml/copia"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        tools:targetApi="33"
+        android:networkSecurityConfig="@xml/red"
+        android:supportsRtl="true"
+        android:theme="@style/Tema.Zorro">
+
+        <activity
+            android:name=".Principal"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- La captura de red: una VPN local que solo existe mientras dura el análisis -->
+        <service
+            android:name=".red.Captura"
+            android:exported="false"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+        </service>
+        <!-- Recoge el código de emparejamiento que se escribe en la notificación -->
+        <receiver
+            android:name=".automatica.Codigo$Recibe"
+            android:exported="false" />
+    </application>
+</manifest>

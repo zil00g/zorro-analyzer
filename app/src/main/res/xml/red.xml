@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Todo por HTTPS salvo la autoridad de sellado de la ACCV, que solo atiende por HTTP. Su
+     respuesta va firmada por ella: la app comprueba la firma, que la cadena llega a la raíz de la
+     ACCV que lleva dentro y que sella lo que se pidió. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">tss.accv.es</domain>
+    </domain-config>
+</network-security-config>

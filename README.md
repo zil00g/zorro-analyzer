@@ -45,3 +45,5 @@ Finalmente, cuando ya no se necesite la aplicación se puede desinstalar desde l
 <p align="center"><img src="capturas/9-desinstalar.png" width="300" alt="Desinstalar Zorro Analyzer"></p>
 
 La política de privacidad está en [PRIVACIDAD.md](PRIVACIDAD.md).
+
+Zorro Analyzer es software libre con licencia GPL versión 3 o posterior, que está en el archivo LICENSE. En este repositorio está el código necesario para compilar la aplicación. Las piezas de otros proyectos que lleva dentro mantienen su propia licencia y se citan en THIRD-PARTY-NOTICES.txt, y los indicadores de Maltrail Trails tienen además su licencia aparte en datos-trails/trails/LICENSE.md.

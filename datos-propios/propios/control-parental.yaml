@@ -1,0 +1,99 @@
+# Zorro Analyzer - lista propia de control parental y localizadores
+# Copyright (C) 2026 zil00g <zil00g@protonmail.com>
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Apps que vigilan a otra persona desde su propio teléfono y que no están en Echap: control
+# parental, localizadores de "familia" y alguna que no se esconde. Cada paquete se comprobó a
+# mano en su ficha oficial el 8-12-2026. Solo las que se instalan en el teléfono vigilado.
+# Mismo formato que watchware.yaml de Echap. Salen en el bloque Control parental, tildadas.
+
+# Google Play
+- name: Norton Family
+  type: watchware
+  packages:
+  - com.symantec.familysafety
+# Google Play
+- name: Bitdefender Parental Control
+  type: watchware
+  packages:
+  - com.bitdefender.parentaladvisor
+# Google Play, app del menor
+- name: McAfee Safe Family
+  type: watchware
+  packages:
+  - com.mcafee.mmschild
+# Google Play
+- name: Mobicip
+  type: watchware
+  packages:
+  - mobicip.com.safeBrowserff
+# Google Play, app del menor
+- name: AirDroid Parental Control
+  type: watchware
+  packages:
+  - com.sand.airdroidkidp
+# Aptoide
+- name: Locategy
+  type: watchware
+  packages:
+  - com.locategy.family
+# Aptoide
+- name: SecureKids
+  type: watchware
+  packages:
+  - com.securekids.launcher_reloaded
+# Aptoide
+- name: Parentsaround
+  type: watchware
+  packages:
+  - com.pdlp.android.app
+# Aptoide
+- name: Family Locator Sygic
+  type: watchware
+  packages:
+  - com.sygic.familywhere.android
+# Aptoide
+- name: Locator 24
+  type: watchware
+  packages:
+  - locator24.com.main
+# Aptoide
+- name: Connected Family Locator
+  type: watchware
+  packages:
+  - net.kayisoft.familytracker
+# Aptoide
+- name: Family Locator Simple Design
+  type: watchware
+  packages:
+  - phonetracker.locationtracker.familylocator.trackingapp
+# Aptoide
+- name: Family Locator QR Reader Team
+  type: watchware
+  packages:
+  - family.locator.find.my.friends
+# Aptoide
+- name: FindU
+  type: watchware
+  packages:
+  - com.family.locator.find.my.kids
+# Aptoide
+- name: Track My Phone GPSWOX
+  type: watchware
+  packages:
+  - org.mobilegpstracker.client
+# Aptoide
+- name: GPS Phone Tracker Spy
+  type: watchware
+  packages:
+  - com.startup.find_location
+# Aptoide
+- name: GirlFriend Cell Tracker
+  type: watchware
+  packages:
+  - com.omrup.cell.tracker
+# Aptoide, se hace pasar por el marcador y fotografía la cara de quien lo usa
+- name: Contritrack Phone
+  type: watchware
+  packages:
+  - com.contritrack.phone

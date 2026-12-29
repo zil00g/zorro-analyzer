@@ -1,0 +1,10 @@
+Código copiado de sus repositorios, sin compilados de terceros:
+
+- libadb-android 3.1.1, https://github.com/MuntashirAkon/libadb-android, commit c849886ebc6d48e7b46d967e78a6bb65c90c3b74, GPL-3.0-or-later o Apache-2.0. En src/main/java/io/github/muntashirakon/adb. Único cambio: SslUtils.getSslContext ya no guarda el contexto TLS de una vez para otra, porque lleva dentro la clave de entonces y Zorro usa una clave nueva en cada eliminación. Segundo cambio: AdbStream.read también sale de la espera cuando el otro lado ya cerró y no queda nada por leer (mPendingClose); si no, tras leer lo último de una orden se quedaba esperando para siempre. Fuera package.html.
+
+- spake2-java 2.2.1, https://github.com/MuntashirAkon/spake2-java, commit 7615ddd680b990e14513ebb66eac4cb0dbf82464, LGPL-3.0. La parte de Android: src/main/java/io/github/muntashirakon/crypto/spake2 y src/main/cpp/spake2_jni.cpp. Sin cambios.
+
+- spake2-c, submódulo de la anterior, https://github.com/MuntashirAkon/spake2-c, commit 0d15933e5ba3e662cb01245a7ac0dc9fca3eac31, LGPL-3.0. En src/main/cpp/spake2-c, sin test.c ni Makefile. Sin cambios. CMakeLists.txt es propio.
+
+Las licencias, en licencias/. Conscrypt 2.5.3 (Apache-2.0) y BouncyCastle 1.87 (MIT) vienen de Maven Central y Gradle comprueba su suma en gradle/verification-metadata.xml.
+El aviso de lint TrustAllX509TrustManager de SslUtils se calla en app/lint.xml, solo para jars ya compilados, con el motivo.
